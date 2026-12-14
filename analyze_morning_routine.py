@@ -126,7 +126,7 @@ def generate_figures(df: pd.DataFrame) -> None:
     ax2.legend(loc='upper left', fontsize=7.8, frameon=True, ncol=4)
 
     plt.tight_layout()
-    plt.savefig('fig1_temporal_commute_delay.png', dpi=300)
+    plt.savefig('Fig 1.png', dpi=300)
     plt.close()
 
     # --- FIGURE 2: Morning Breakdown & Schedule Distributions ---
@@ -186,7 +186,7 @@ def generate_figures(df: pd.DataFrame) -> None:
     ax2.legend(title='', loc='upper right', fontsize=7.8, frameon=True)
 
     plt.tight_layout()
-    plt.savefig('fig2_routine_punctuality.png', dpi=300)
+    plt.savefig('Fig 2.png', dpi=300)
     plt.close()
 
 
