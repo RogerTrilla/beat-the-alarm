@@ -37,8 +37,8 @@ Derived variables, in minutes:
 
 - `Data PET-Project.xlsx`: raw data
 - `analyze_morning_routine.py`: analysis script
-- `fig1_temporal_commute_delay.png`: commute time and arrival delay over time
-- `fig2_routine_punctuality.png`: routine breakdown and delay by schedule
+- `Fig 1.png`: commute time and arrival delay over time
+- `Fig 2.png`: routine breakdown and delay by schedule
 
 ## How to reproduce
 
